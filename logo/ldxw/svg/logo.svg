@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="512" height="512" role="img" aria-label="林的小窝 精修">
+  <defs>
+    <linearGradient id="bg" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#FDF8F0"/><stop offset="50%" stop-color="#F8EFE0"/><stop offset="100%" stop-color="#F0E2CB"/>
+    </linearGradient>
+    <linearGradient id="roofG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B27E50"/><stop offset="50%" stop-color="#8C5C36"/><stop offset="100%" stop-color="#6A4023"/>
+    </linearGradient>
+    <linearGradient id="wallG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A9744A"/><stop offset="100%" stop-color="#8B5C36"/>
+    </linearGradient>
+    <linearGradient id="winG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE79A"/><stop offset="55%" stop-color="#FFCB63"/><stop offset="100%" stop-color="#F5A23C"/>
+    </linearGradient>
+    <linearGradient id="grassG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BCD3A2"/><stop offset="100%" stop-color="#8AAE72"/>
+    </linearGradient>
+    <filter id="sh" x="-45%" y="-45%" width="190%" height="190%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4.5" flood-color="#5A3418" flood-opacity="0.3"/>
+    </filter>
+    <filter id="wglow" x="-110%" y="-110%" width="320%" height="320%">
+      <feDropShadow dx="0" dy="0" stdDeviation="7" flood-color="#FFB63D" flood-opacity="0.6"/>
+    </filter>
+    <clipPath id="cc"><circle cx="150" cy="150" r="143"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#cc)">
+    <circle cx="150" cy="150" r="143" fill="url(#bg)"/>
+
+    <!-- 草坡 -->
+    <path d="M 4 237 Q 150 213 296 237 L 296 296 L 4 296 Z" fill="url(#grassG)" opacity="0.6"/>
+
+    <!-- 树 -->
+    <g>
+      <path d="M 60 230 L 68 209 L 63 209 L 71 190 L 66 190 L 73 171 L 80 190 L 75 190 L 83 209 L 78 209 L 86 230 Z" fill="#7DA46A"/>
+      <path d="M 214 232 L 221 212 L 217 212 L 223 194 L 219 194 L 225 176 L 231 194 L 227 194 L 233 212 L 229 212 L 236 232 Z" fill="#6E9A5C" opacity="0.9"/>
+    </g>
+
+    <!-- 屋 -->
+    <g filter="url(#sh)">
+      <path d="M 90 152 L 143 96 Q 150 88 157 96 L 210 152"
+            fill="none" stroke="url(#roofG)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="106" y="158" width="88" height="56" rx="11" fill="none" stroke="url(#wallG)" stroke-width="15"/>
+    </g>
+
+    <!-- 烟囱 -->
+    <rect x="172" y="94" width="12" height="30" rx="2.5" fill="#7A4B2A"/>
+    <path d="M 178 83 C 185 74, 174 65, 181 54" fill="none" stroke="#C9BDA6" stroke-width="5.2" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- 窗 -->
+    <g filter="url(#wglow)">
+      <rect x="126" y="171" width="48" height="38" rx="7" fill="#E2A03C"/>
+      <rect x="128.5" y="173.5" width="20.5" height="15.5" rx="3" fill="url(#winG)"/>
+      <rect x="152" y="173.5" width="20.5" height="15.5" rx="3" fill="url(#winG)"/>
+      <rect x="128.5" y="191.5" width="20.5" height="15.5" rx="3" fill="url(#winG)"/>
+      <rect x="152" y="191.5" width="20.5" height="15.5" rx="3" fill="url(#winG)"/>
+    </g>
+  </g>
+  <circle cx="150" cy="150" r="142.5" fill="none" stroke="#8C5C36" stroke-width="1.4" opacity="0.25"/>
+</svg>
